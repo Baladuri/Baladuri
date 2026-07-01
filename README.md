@@ -27,7 +27,7 @@ Currently exploring how AI-assisted and agentic development changes the way soft
 
 ## 🎓 Background
 
-M.Sc. Computer Science (NLP specialisation), Bauhaus-Universität Weimar
+M.Sc. Computer Science for Digital Media, Bauhaus-Universität Weimar
 
 ## 📫 Reach me
 
