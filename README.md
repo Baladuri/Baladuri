@@ -2,6 +2,8 @@
 
 Software Engineer based in Munich, Germany — 5+ years building production web applications with **C#/.NET**, **Angular**, and **Azure**.
 
+🌐 **[Portfolio](https://tauqeer-portfolio-omega.vercel.app)** — see my full experience, projects, and skills
+
 Currently exploring how AI-assisted and agentic development changes the way software gets built — using Claude Code, GitHub Copilot, and building my own multi-agent systems on the side.
 
 ## 🔧 What I work with
@@ -31,4 +33,4 @@ M.Sc. Computer Science for Digital Media, Bauhaus-Universität Weimar
 
 ## 📫 Reach me
 
-[LinkedIn](https://linkedin.com/in/tauqeer-ashraf-8414b4145) · tauqeer.ashraf12@gmail.com
+[LinkedIn](https://linkedin.com/in/tauqeer-ashraf-8414b4145) · [tauqeer.ashraf12@gmail.com](mailto:tauqeer.ashraf12@gmail.com)
